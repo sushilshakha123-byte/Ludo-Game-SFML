@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ludop/ludop.vcxproj" Id="0eb188f4-627b-47b9-a14b-70b9160068b4" />
+</Solution>
