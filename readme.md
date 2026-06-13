@@ -44,6 +44,11 @@ LudoGame/
 
 ---
 
+## 🎥 Demo Video
+
+Download / view the demo here:
+https://github.com/sushilshakha123-byte/Ludo-Game-SFML/releases
+
 ## 👨‍💻 Author
 
 Susil Sakhakarmi
